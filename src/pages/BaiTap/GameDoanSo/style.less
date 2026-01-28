@@ -1,0 +1,66 @@
+.game-container {
+	padding: 24px;
+
+	.game-card {
+		border-radius: 8px;
+		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+	}
+
+	.game-info-card {
+		height: 100%;
+		border: 1px solid #f0f0f0;
+
+		.stats-section {
+			margin: 20px 0;
+			padding: 16px;
+			background: #fafafa;
+			border-radius: 4px;
+		}
+
+		.input-section {
+			margin: 20px 0;
+		}
+	}
+
+	.history-card {
+		height: 100%;
+		border: 1px solid #f0f0f0;
+
+		.history-list {
+			max-height: 400px;
+			overflow-y: auto;
+
+			.history-item {
+				margin: 8px 0;
+				padding: 12px;
+				border-radius: 4px;
+				transition: all 0.3s;
+
+				&.low {
+					background: #e6f7ff;
+					border-left: 3px solid #1890ff;
+				}
+
+				&.high {
+					background: #fff1f0;
+					border-left: 3px solid #ff4d4f;
+				}
+
+				&.correct {
+					background: #f6ffed;
+					border-left: 3px solid #52c41a;
+				}
+
+				.guess-number {
+					display: inline-block;
+					min-width: 80px;
+					font-weight: 500;
+				}
+
+				&:hover {
+					transform: translateX(4px);
+				}
+			}
+		}
+	}
+}

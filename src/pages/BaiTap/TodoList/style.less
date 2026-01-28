@@ -1,0 +1,55 @@
+.todo-container {
+	padding: 24px;
+
+	.todo-card {
+		border-radius: 8px;
+		box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+	}
+
+	.todo-stats-card {
+		height: 100%;
+		border: 1px solid #f0f0f0;
+
+		.stats-section {
+			margin: 20px 0;
+			padding: 16px;
+			background: #fafafa;
+			border-radius: 4px;
+
+			.stat-item {
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				margin-bottom: 8px;
+			}
+		}
+
+		.filter-section {
+			margin-top: 20px;
+		}
+	}
+
+	.todo-list-card {
+		height: 100%;
+		border: 1px solid #f0f0f0;
+
+		.todo-item {
+			margin: 8px 0;
+			padding: 16px;
+			border: 1px solid #f0f0f0;
+			border-radius: 4px;
+			transition: all 0.3s;
+
+			&.completed {
+				background: #f6ffed;
+				border-color: #b7eb8f;
+				opacity: 0.8;
+			}
+
+			&:hover {
+				box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+				transform: translateY(-2px);
+			}
+		}
+	}
+}
